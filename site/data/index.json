@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T23:26:04.023Z",
+ "updatedAt": "2026-12-02T08:01:44.259Z",
  "source": "https://umassdining.com/menu-search",
  "repo": "meshyl07/Dining-hall-calroie-tracker-",
  "branch": "claude/umass-dining-calorie-tracker-swte2b",
@@ -22,69 +22,15 @@
    "name": "Hampshire"
   }
  ],
- "start": "2026-11-16",
- "end": "2026-12-14",
+ "start": "2026-11-18",
+ "end": "2026-12-16",
  "hallEnd": {
-  "berkshire": "2026-12-14",
-  "franklin": "2026-12-14",
-  "hampshire": "2026-12-14",
-  "worcester": "2026-12-14"
+  "berkshire": "2026-12-15",
+  "franklin": "2026-12-15",
+  "hampshire": "2026-12-15",
+  "worcester": "2026-12-16"
  },
  "days": {
-  "2026-11-16": {
-   "berkshire": [
-    "lunch",
-    "dinner",
-    "latenight",
-    "grabngo"
-   ],
-   "franklin": [
-    "breakfast",
-    "lunch",
-    "dinner",
-    "grabngo"
-   ],
-   "hampshire": [
-    "breakfast",
-    "lunch",
-    "dinner",
-    "grabngo"
-   ],
-   "worcester": [
-    "breakfast",
-    "lunch",
-    "dinner",
-    "latenight",
-    "grabngo"
-   ]
-  },
-  "2026-11-17": {
-   "berkshire": [
-    "lunch",
-    "dinner",
-    "latenight",
-    "grabngo"
-   ],
-   "franklin": [
-    "breakfast",
-    "lunch",
-    "dinner",
-    "grabngo"
-   ],
-   "hampshire": [
-    "breakfast",
-    "lunch",
-    "dinner",
-    "grabngo"
-   ],
-   "worcester": [
-    "breakfast",
-    "lunch",
-    "dinner",
-    "latenight",
-    "grabngo"
-   ]
-  },
   "2026-11-18": {
    "berkshire": [
     "lunch",
@@ -706,6 +652,41 @@
     "dinner",
     "latenight",
     "grabngo"
+   ]
+  },
+  "2026-12-15": {
+   "berkshire": [
+    "lunch",
+    "dinner",
+    "latenight",
+    "grabngo"
+   ],
+   "franklin": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "grabngo"
+   ],
+   "hampshire": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "grabngo"
+   ],
+   "worcester": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "latenight",
+    "grabngo"
+   ]
+  },
+  "2026-12-16": {
+   "worcester": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "latenight"
    ]
   }
  }
