@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-03T12:39:30.723Z",
+ "updatedAt": "2026-12-04T10:16:22.538Z",
  "source": "https://umassdining.com/menu-search",
  "repo": "meshyl07/Dining-hall-calroie-tracker-",
  "branch": "claude/umass-dining-calorie-tracker-swte2b",
@@ -22,42 +22,15 @@
    "name": "Hampshire"
   }
  ],
- "start": "2026-11-19",
- "end": "2026-12-17",
+ "start": "2026-11-20",
+ "end": "2026-12-18",
  "hallEnd": {
-  "berkshire": "2026-12-15",
-  "franklin": "2026-12-15",
-  "hampshire": "2026-12-17",
-  "worcester": "2026-12-17"
+  "berkshire": "2026-12-18",
+  "franklin": "2026-12-18",
+  "hampshire": "2026-12-18",
+  "worcester": "2026-12-18"
  },
  "days": {
-  "2026-11-19": {
-   "berkshire": [
-    "lunch",
-    "dinner",
-    "latenight",
-    "grabngo"
-   ],
-   "franklin": [
-    "breakfast",
-    "lunch",
-    "dinner",
-    "grabngo"
-   ],
-   "hampshire": [
-    "breakfast",
-    "lunch",
-    "dinner",
-    "grabngo"
-   ],
-   "worcester": [
-    "breakfast",
-    "lunch",
-    "dinner",
-    "latenight",
-    "grabngo"
-   ]
-  },
   "2026-11-20": {
    "berkshire": [
     "lunch",
@@ -655,6 +628,18 @@
    ]
   },
   "2026-12-16": {
+   "berkshire": [
+    "lunch",
+    "dinner",
+    "latenight",
+    "grabngo"
+   ],
+   "franklin": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "grabngo"
+   ],
    "hampshire": [
     "breakfast",
     "lunch",
@@ -670,6 +655,45 @@
    ]
   },
   "2026-12-17": {
+   "berkshire": [
+    "lunch",
+    "dinner",
+    "latenight",
+    "grabngo"
+   ],
+   "franklin": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "grabngo"
+   ],
+   "hampshire": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "grabngo"
+   ],
+   "worcester": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "latenight",
+    "grabngo"
+   ]
+  },
+  "2026-12-18": {
+   "berkshire": [
+    "lunch",
+    "dinner",
+    "latenight",
+    "grabngo"
+   ],
+   "franklin": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "grabngo"
+   ],
    "hampshire": [
     "breakfast",
     "lunch",
