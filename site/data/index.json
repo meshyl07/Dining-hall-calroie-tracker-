@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T01:57:10.861Z",
+ "updatedAt": "2026-12-15T07:42:24.926Z",
  "source": "https://umassdining.com/menu-search",
  "repo": "meshyl07/Dining-hall-calroie-tracker-",
  "branch": "claude/umass-dining-calorie-tracker-swte2b",
@@ -22,63 +22,15 @@
    "name": "Hampshire"
   }
  ],
- "start": "2026-11-29",
- "end": "2026-12-27",
+ "start": "2026-12-01",
+ "end": "2026-12-29",
  "hallEnd": {
   "berkshire": "2026-12-23",
   "franklin": "2026-12-23",
   "hampshire": "2026-12-23",
-  "worcester": "2026-12-27"
+  "worcester": "2026-12-29"
  },
  "days": {
-  "2026-11-29": {
-   "berkshire": [
-    "lunch",
-    "dinner",
-    "latenight"
-   ],
-   "franklin": [
-    "lunch",
-    "dinner"
-   ],
-   "hampshire": [
-    "lunch",
-    "dinner"
-   ],
-   "worcester": [
-    "breakfast",
-    "lunch",
-    "dinner",
-    "latenight"
-   ]
-  },
-  "2026-11-30": {
-   "berkshire": [
-    "lunch",
-    "dinner",
-    "latenight",
-    "grabngo"
-   ],
-   "franklin": [
-    "breakfast",
-    "lunch",
-    "dinner",
-    "grabngo"
-   ],
-   "hampshire": [
-    "breakfast",
-    "lunch",
-    "dinner",
-    "grabngo"
-   ],
-   "worcester": [
-    "breakfast",
-    "lunch",
-    "dinner",
-    "latenight",
-    "grabngo"
-   ]
-  },
   "2026-12-01": {
    "berkshire": [
     "lunch",
@@ -681,6 +633,22 @@
    ]
   },
   "2026-12-27": {
+   "worcester": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "latenight"
+   ]
+  },
+  "2026-12-28": {
+   "worcester": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "latenight"
+   ]
+  },
+  "2026-12-29": {
    "worcester": [
     "breakfast",
     "lunch",
