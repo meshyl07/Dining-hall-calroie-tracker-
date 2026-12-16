@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-15T07:42:24.926Z",
+ "updatedAt": "2026-12-16T04:45:44.096Z",
  "source": "https://umassdining.com/menu-search",
  "repo": "meshyl07/Dining-hall-calroie-tracker-",
  "branch": "claude/umass-dining-calorie-tracker-swte2b",
@@ -591,8 +591,7 @@
   "2026-12-23": {
    "berkshire": [
     "lunch",
-    "dinner",
-    "grabngo"
+    "dinner"
    ],
    "franklin": [
     "breakfast",
