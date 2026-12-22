@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T02:10:56.051Z",
+ "updatedAt": "2026-12-22T17:34:30.235Z",
  "source": "https://umassdining.com/menu-search",
  "repo": "meshyl07/Dining-hall-calroie-tracker-",
  "branch": "claude/umass-dining-calorie-tracker-swte2b",
@@ -22,42 +22,15 @@
    "name": "Hampshire"
   }
  ],
- "start": "2026-12-07",
- "end": "2027-01-04",
+ "start": "2026-12-08",
+ "end": "2027-01-05",
  "hallEnd": {
   "berkshire": "2026-12-23",
   "franklin": "2026-12-23",
   "hampshire": "2026-12-23",
-  "worcester": "2027-01-04"
+  "worcester": "2027-01-05"
  },
  "days": {
-  "2026-12-07": {
-   "berkshire": [
-    "lunch",
-    "dinner",
-    "latenight",
-    "grabngo"
-   ],
-   "franklin": [
-    "breakfast",
-    "lunch",
-    "dinner",
-    "grabngo"
-   ],
-   "hampshire": [
-    "breakfast",
-    "lunch",
-    "dinner",
-    "grabngo"
-   ],
-   "worcester": [
-    "breakfast",
-    "lunch",
-    "dinner",
-    "latenight",
-    "grabngo"
-   ]
-  },
   "2026-12-08": {
    "berkshire": [
     "lunch",
@@ -516,6 +489,14 @@
    ]
   },
   "2027-01-04": {
+   "worcester": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "latenight"
+   ]
+  },
+  "2027-01-05": {
    "worcester": [
     "breakfast",
     "lunch",
